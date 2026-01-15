@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { CheckCircle, Home, ShoppingBag } from 'lucide-react';
+import { CheckCircle, Home, ShoppingBag, MapPin } from 'lucide-react';
 import { useEffect } from 'react';
 import confetti from 'canvas-confetti';
 
